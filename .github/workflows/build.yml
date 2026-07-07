@@ -17,6 +17,7 @@ jobs:
       - run: pip install -r requirements.txt pyinstaller
       - run: >
           pyinstaller --onefile --windowed --name ASCENT
+          --collect-all streamlit
           --add-data "app.py;."
           --add-data "ascent_model.xlsm;."
           main.py
@@ -35,6 +36,7 @@ jobs:
       - run: pip install -r requirements.txt pyinstaller
       - run: >
           pyinstaller --onefile --windowed --name ASCENT
+          --collect-all streamlit
           --add-data "app.py:."
           --add-data "ascent_model.xlsm:."
           main.py
